@@ -1,4 +1,4 @@
-# List of the most important things to consider when planning and proposing your article idea.
+# List of the most important things to consider when planning and proposing your technical article
 
 ## Writing an Outline
 
@@ -13,7 +13,7 @@ An outline is like a skeleton, showing an article’s limbs and bones. It’s si
 ## Title
 Title is crucial as it significantly impacts the article's success. Aim for longer titles (50-60 characters) to enhance reader attraction and SEO potential.
 
-## Introduction
+## Introduction [optional]
 Craft a vital introduction that communicates the article's essence, importance, relevance, and learning objectives. Ensure your outline succinctly covers these key points.
 
 ## Headings
@@ -25,7 +25,7 @@ List of main headlines and key points writing about.
 ## List main points
 Under each heading to guide your discussion. Consider them as potential paragraphs. Readers often scan headings and the initial words of paragraphs for a quick overview.
 
-## Conclusion
+## Conclusion [optional]
 Wrap up your article with concise thoughts that reinforce main points and guide readers on the next steps. Include a simple list of these concluding points in your outline.
 
 ## Demo outline
@@ -71,6 +71,6 @@ Writing clean code is an essential part of software development that helps to im
 -----
 Need helps? Reach me out
 
-> Email: contact@multividas.com
+> Email: multividasdotcom@gmail.com
 
 All the best :beer:
